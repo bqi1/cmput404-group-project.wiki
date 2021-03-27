@@ -1,5 +1,3 @@
-What's our service called
-
 # **POSTING:**
 
 ## **The webservice allows users to view, create, modify, and delete posts via API endpoints. The allowed methods to do this are GET, POST, PUT, and DELETE. Below are detailed instructions and examples of the endpoints, and the methods used to interact with posts:**
@@ -71,7 +69,13 @@ Delete a post with *<unique_post_id>*
 
 
 
+# **Likes:**
 
-GET
+GET a list of likes from other authors on author_id’s post post_id
 
 http://c404posties.herokuapp.com/author/<UUID>/posts/<Post ID>/likes/
+
+GET list what public things author_id liked(only have likes for now).
+
+It’s a list of likes originating from this author
+
