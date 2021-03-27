@@ -73,7 +73,7 @@ Delete a post with *<unique_post_id>*
 
 GET a list of likes from other authors on author_id’s post post_id
 
-- http://c404posties.herokuapp.com/author/{UUID}/posts/{PostID>}/likes/
+- http://c404posties.herokuapp.com/author/{UUID}/posts/{PostID}/likes/
 
 GET list what public things author_id liked(only have likes for now).
 
