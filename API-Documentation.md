@@ -12,15 +12,15 @@ Below are the two endpoints used to interact with posts:
 /author/*<unique_user_id>*/posts/*<unique_post_id>*
 
 The first endpoint is for:
-    - viewing all posts by the author with *<unique_user_id>*
-    - creating a post for the author with *<unique_user_id>* with a randomly assigned unique post id
+- viewing all posts by the author with *<unique_user_id>*
+- creating a post for the author with *<unique_user_id>* with a randomly assigned unique post id
 These two functions are performed via GET and POST requests respectively. POST requests to this endpoint require authentication.
 
 The second endpoint is for:
-    - viewing a post with *<unique_post_id>* by the author with *<unique_user_id>*
-    - modifying a post with *<unique_post_id>* by the author with *<unique_user_id>*
-    - creating a post for the author with *<unique_user_id>* with a post id of *<unique_post_id>*
-    - modifying a post with *<unique_post_id>* by the author with *<unique_user_id>*
+- viewing a post with *<unique_post_id>* by the author with *<unique_user_id>*
+- modifying a post with *<unique_post_id>* by the author with *<unique_user_id>*
+- creating a post for the author with *<unique_user_id>* with a post id of *<unique_post_id>*
+- modifying a post with *<unique_post_id>* by the author with *<unique_user_id>*
 These four functions are perforemd via GET, POST, PUT and DELETE requests respectively. POST, PUT, and DELETE requests to this endpoint require authentication.
 
 ## **(PLEASE NOTE: the host may vary so all examples from this point forward use localhost on port 8000. All examples user cURL)**
@@ -68,3 +68,10 @@ To delete apost, send a DELETE request to the second endpoint, and the post with
 Delete a post with *<unique_post_id>*
 
 - curl -X DELETE http://localhost:8000/author/*<unique_user_id>*/posts/*<unique_post_id>* H 'Authorization: Token *<author_api_token>*'
+
+
+
+
+GET
+
+http://c404posties.herokuapp.com/author/<UUID>/posts/<Post ID>/likes/
