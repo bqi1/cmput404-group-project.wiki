@@ -77,5 +77,4 @@ http://c404posties.herokuapp.com/author/<UUID>/posts/<Post ID>/likes/
 
 GET list what public things author_id liked(only have likes for now).
 
-It’s a list of likes originating from this author
-
+http://c404posties.herokuapp.com/author/<UUID>/liked/
