@@ -151,4 +151,6 @@ returns:
 
 POST the Author with http://c404posties.herokuapp.com/author/{UUID}, can only update Github and DisplayName. Must include both parameters.
 
+# **Comment:**
 
+GET comments of a post with unique post_id from other authors with their user_id.
