@@ -154,3 +154,9 @@ POST the Author with http://c404posties.herokuapp.com/author/{UUID}, can only up
 # **Comment:**
 
 GET comments of a post with unique post_id from other authors with their user_id.
+
+curl https://c404posties.herokuapp.com/author/3/posts/4375/commentposts/2190234
+
+should return:
+
+{"comment_id":"2190234", "from_user":"3", "comment_text":"a bunch of string","post_id":"4375","to_user":"whoever user id is"}
