@@ -80,6 +80,7 @@ Example response:
     }
 ]
 
+You can do https://c404posties.herokuapp.com/posts to retrieve all public posts
 
 View post with *<unique_post_id>* by author with *<unique_user_id>*
 
