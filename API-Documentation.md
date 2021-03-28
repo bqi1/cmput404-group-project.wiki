@@ -159,4 +159,4 @@ curl https://c404posties.herokuapp.com/author/3/posts/4375/commentpost/2190234
 
 should return:
 
-{"type":"comment","author":{"type":"author","id":"http://c404posties.herokuapp.com/author/3","url":"http://c404posties.herokuapp.com/author/3","host":"http://c404posties.herokuapp.com/","displayName":"hf","github":""},"comment":"a bunch of string","contentType":"text","published":"2021-03-28T17:53+00:00","id":"http://c404posties.herokuapp.com/author/3/posts/4735/commentpost/2190234"}
+{"type":"comment","author":[{"type":"author","id":"http://c404posties.herokuapp.com/author/3","url":"http://c404posties.herokuapp.com/author/3","host":"http://c404posties.herokuapp.com/","displayName":"hf","github":""}],"comment":"a bunch of string","contentType":"text","published":"2021-03-28T17:53+00:00","id":"http://c404posties.herokuapp.com/author/3/posts/4735/commentpost/2190234"}
