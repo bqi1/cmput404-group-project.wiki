@@ -33,6 +33,29 @@ View all posts by author with *<unique_user_id>*
 - curl http://localhost:8000/author/*<unique_user_id>*/posts/
 - curl http://localhost:8000/author/*<unique_user_id>*/posts/ H 'Authorization: Token *<author_api_token>*'
 
+For example:
+[
+    {
+        "post_id": 252376072,
+        "user_id": "bf8765cdf691488aaea2b8e200c6be80",
+        "title": "dqw",
+        "description": "",
+        "markdown": false,
+        "content": "",
+        "image": "0",
+        "privfriends": false,
+        "timestamp": "2021-03-27 23:43:40.044492",
+        "id": "http://127.0.0.1:8000/author/bf8765cdf691488aaea2b8e200c6be80/posts/252376072",
+        "author": {
+            "id": "http://http://127.0.0.1:8000/author/bf8765cdf691488aaea2b8e200c6be80",
+            "host": "http://127.0.0.1:8000/",
+            "displayName": "qw",
+            "url": "http://127.0.0.1:8000/firstapp/8",
+            "github": ""
+        }
+    }
+]
+
 View post with *<unique_post_id>* by author with *<unique_user_id>*
 
 - curl http://localhost:8000/author/*<unique_user_id>*/posts/*<unique_post_id>*
@@ -79,3 +102,18 @@ GET a list of likes from other authors on author_id’s post post_id
 GET list what public things author_id liked(only have likes for now).
 
 - http://c404posties.herokuapp.com/author/{UUID}/liked/
+
+# **Author:**
+
+GET the Author with http://c404posties.herokuapp.com/author/{UUID}:
+For example:
+
+curl https://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716
+
+returns:
+
+{"id": "http://http://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716", "host": "http://c404posties.herokuapp.com/", "displayName": "qweqweqwe", "url": "http://c404posties.herokuapp.com/firstapp/28", "github": ""}
+
+POST the Author with http://c404posties.herokuapp.com/author/{UUID}, can only update Github and DisplayName. Must include both parameters.
+
+
