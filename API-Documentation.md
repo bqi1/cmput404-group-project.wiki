@@ -131,7 +131,11 @@ should return
 
 GET list what public things author_id liked(only have likes for now).
 
-- http://c404posties.herokuapp.com/author/{UUID}/liked/
+curl https://c404posties.herokuapp.com/author/743a2d46c7074250a8739b40eb42b5fc/liked/
+
+should return
+
+{"type": "liked", "items": [{"type": "like", "author": {"id": "http://http://c404posties.herokuapp.com/author/743a2d46c7074250a8739b40eb42b5fc", "host": "http://c404posties.herokuapp.com/", "displayName": "jk", "url": "http://c404posties.herokuapp.com/firstapp/9", "github": ""}, "object": "http://c404posties.herokuapp.com/author/743a2d46c7074250a8739b40eb42b5fc/posts/120902739"}]}
 
 
 # **Author:**
