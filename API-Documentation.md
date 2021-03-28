@@ -123,11 +123,15 @@ Delete a post with *<unique_post_id>*
 
 GET a list of likes from other authors on author_id’s post post_id
 
-- http://c404posties.herokuapp.com/author/{UUID}/posts/{PostID}/likes/
+curl https://c404posties.herokuapp.com/author/743a2d46c7074250a8739b40eb42b5fc/posts/120902739/likes/
+
+should return
+{"type": "post likes", "items": [{"type": "like", "author": {"id": "http://http://c404posties.herokuapp.com/author/743a2d46c7074250a8739b40eb42b5fc", "host": "http://c404posties.herokuapp.com/", "displayName": "jk", "url": "http://c404posties.herokuapp.com/firstapp/9", "github": ""}, "object": "/author/743a2d46c7074250a8739b40eb42b5fc/posts/120902739/likes/"}]}
 
 GET list what public things author_id liked(only have likes for now).
 
 - http://c404posties.herokuapp.com/author/{UUID}/liked/
+
 
 # **Author:**
 
