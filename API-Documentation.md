@@ -33,28 +33,46 @@ View all posts by author with *<unique_user_id>*
 - curl http://localhost:8000/author/*<unique_user_id>*/posts/
 - curl http://localhost:8000/author/*<unique_user_id>*/posts/ H 'Authorization: Token *<author_api_token>*'
 
-For example:
+Example response:
+
 [
     {
         "post_id": 252376072,
+
         "user_id": "bf8765cdf691488aaea2b8e200c6be80",
+
         "title": "dqw",
+
         "description": "",
+
         "markdown": false,
+
         "content": "",
+
         "image": "0",
+
         "privfriends": false,
+
         "timestamp": "2021-03-27 23:43:40.044492",
+
         "id": "http://127.0.0.1:8000/author/bf8765cdf691488aaea2b8e200c6be80/posts/252376072",
+
         "author": {
+
             "id": "http://http://127.0.0.1:8000/author/bf8765cdf691488aaea2b8e200c6be80",
+
             "host": "http://127.0.0.1:8000/",
+
             "displayName": "qw",
+
             "url": "http://127.0.0.1:8000/firstapp/8",
+
             "github": ""
+
         }
     }
 ]
+
 
 View post with *<unique_post_id>* by author with *<unique_user_id>*
 
