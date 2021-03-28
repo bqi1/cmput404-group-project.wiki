@@ -1,4 +1,9 @@
 Webserver is https://c404posties.herokuapp.com/
+
+We use Token based authentication. To authenticate, include the header: Authenticate: Token <token>
+
+An example token is 4140681e29230d94ef34d818c6ea49dd7cf4c08e, with UUID of 00bc27728ede481fbdc04066d75dcb85 to get the Author.
+
 # **POSTING:**
 
 ## **The webservice allows users to view, create, modify, and delete posts via API endpoints. The allowed methods to do this are GET, POST, PUT, and DELETE. Below are detailed instructions and examples of the endpoints, and the methods used to interact with posts:**
