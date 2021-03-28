@@ -35,7 +35,9 @@ View all posts by author with *<unique_user_id>*
 
 Example response:
 
+
 [
+
     {
         "post_id": 252376072,
 
