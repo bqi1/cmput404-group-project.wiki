@@ -1,4 +1,4 @@
-Webserver is https://c404posties.herokuapp.com/
+Webserver/host is https://c404posties.herokuapp.com/
 
 We use Token based authentication. To authenticate, include the header: Authenticate: Token <token>
 
