@@ -169,13 +169,17 @@ View Comments:
 
 GET list of comments on a post with unique post_id from other authors with their user_id.
 
-curl https://c404-project.herokuapp.com/author/3/posts/4375/commentpost/2190234
+curl GET https://c404-project.herokuapp.com/author/3/posts/4375/viewComments/
 
 should return:
 
 {"type":"comment","author":{"type":"author","id":"http://c404-project.herokuapp.com/author/3","url":"http://c404-project.herokuapp.com/author/3","host":"http://c404-project.herokuapp.com/","displayName":"hf","github":""},"comment":"a bunch of string","contentType":"text","published":"2021-03-28T17:53+00:00","id":"http://c404-project.herokuapp.com/author/3/posts/4735/commentpost/2190234"}
 
+However, it is not returning the expected format currently.
+
 Create Comments:
+
+Create a new comment on the post with unique post_id created by author with specific user_id.
 
 
 
