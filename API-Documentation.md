@@ -153,6 +153,20 @@ POST the Author with http://c404posties.herokuapp.com/author/{UUID}, can only up
 
 # **Comment:**
 
+The endpoints for interacting with user comments are the following:
+
+/author/<user_id>/posts/<post_id>/commentpost/ and /author/<user_id>/posts/<post_id>/viewComments/
+
+where the former endpoint is used to:
+
+-create comment for a post with unique post id created by a user with unique user id. It can be mainly performed using POST method to update the comment data in the server.
+
+the latter endpoint is used to:
+
+-view comments created for the post with unique post id create by the user with unique user id. It can be mainly performed using GET method to retrieve the comment data in the server.
+
+View Comments:
+
 GET list of comments on a post with unique post_id from other authors with their user_id.
 
 curl https://c404-project.herokuapp.com/author/3/posts/4375/commentpost/2190234
@@ -160,3 +174,8 @@ curl https://c404-project.herokuapp.com/author/3/posts/4375/commentpost/2190234
 should return:
 
 {"type":"comment","author":{"type":"author","id":"http://c404-project.herokuapp.com/author/3","url":"http://c404-project.herokuapp.com/author/3","host":"http://c404-project.herokuapp.com/","displayName":"hf","github":""},"comment":"a bunch of string","contentType":"text","published":"2021-03-28T17:53+00:00","id":"http://c404-project.herokuapp.com/author/3/posts/4735/commentpost/2190234"}
+
+Create Comments:
+
+
+
