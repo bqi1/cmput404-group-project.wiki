@@ -177,9 +177,5 @@ should return:
 
 However, it is not returning the expected format currently.
 
-Create Comments:
-
-Create a new comment on the post with unique post_id created by author with specific user_id.
-
 
 
