@@ -36,7 +36,7 @@ All posts that are not private are returned regardless of authentication passed.
 View all posts by author with *<unique_user_id>*
 
 - curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/
-- curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u *<Username>*:*<Password>*
+- curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u <Username>:<Password>
 
 Example response:
 
