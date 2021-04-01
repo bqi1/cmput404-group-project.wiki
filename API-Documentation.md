@@ -33,7 +33,7 @@ These four functions are perforemd via GET, POST, PUT and DELETE requests respec
 ### **Authenticating posts**
 For all actions that require authentication, there are 2 ways to do it:
 - Through basicauth: in cURL, pass -u *<username>*:*<password>*
-- Through tokenauth: in cURL, pass -H "Authorization: Token: *<author_api_token>*"
+- Through tokenauth: in cURL, pass -H "Authorization: Token *<author_api_token>*"
 
 ### **Viewing posts:**
 To view all posts by an author, make a GET request to the first endpoint, and to see a specific post, make a GET request to the second endpoint.
