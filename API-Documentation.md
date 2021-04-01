@@ -236,6 +236,10 @@ For example:
 
 use curl --data "comment=see you" http://c404-project.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/ adds a new comment to the database table of firstapp_comment and shows on the view comments webpage.
 
+## **Friends**
+
+We now can searching for remote user and go into their profile page to send a friend request.
+
 
 
 
