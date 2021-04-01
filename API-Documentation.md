@@ -1,8 +1,7 @@
-Webserver/host is https://c404posties.herokuapp.com/
+The Webserver is https://c404posties.herokuapp.com/
 
-We use Token based authentication. To authenticate, include the header: Authenticate: Token <token>
+We use Basic Authentication. An example admin authentication (Username:Password) is AdminB:AdminB and an example normal user authentication is NormalUser:Pass
 
-An example token is 4140681e29230d94ef34d818c6ea49dd7cf4c08e, with UUID of 00bc27728ede481fbdc04066d75dcb85 to get the Author.
 
 # **POSTING:**
 
