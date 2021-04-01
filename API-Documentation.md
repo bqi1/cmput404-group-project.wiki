@@ -213,7 +213,19 @@ use curl GET https://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b
 
 returns the following:
 
-{"type":"comment","author":{"type":"author","id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a","url":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a","host":"http://c404posties.herokuapp.com/","displayName":"gg1","github":""},"comment":"how are you today","contentType":"text/markdown","published":"2021-03-28T17:53+00:00","id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/1296491645"}
+{"type":"comment",
+"author":
+{
+"type":"author",
+"id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a",
+"url":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a",
+"host":"http://c404posties.herokuapp.com/",
+"displayName":"gg1",
+"github":""},
+"comment":"how are you today",
+"contentType":"text/markdown",
+"published":"2021-03-28T17:53+00:00",
+"id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/1296491645"}
 
 ## **Create Comments**:
 
