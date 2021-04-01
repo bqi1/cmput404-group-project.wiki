@@ -110,7 +110,7 @@ Example response:
 
 ]
 
-You can do https://c404posties.herokuapp.com/posts to retrieve all public posts
+You can do https://c404posties.herokuapp.com/posts to retrieve all public posts from our server exclusively. It will return a list of posts.
 
 View post with *<unique_post_id>* by author with *<unique_user_id>*
 
