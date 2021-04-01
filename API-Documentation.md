@@ -221,9 +221,7 @@ Creating a comment can be done using curl --data with new comment content and se
 
 For example:
 
-use curl --data "comment=see you" http://c404-project.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/
-
-adds a new comment to the database table of firstapp_comment and shows on the view comments webpage.
+use curl --data "comment=see you" http://c404-project.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/ adds a new comment to the database table of firstapp_comment and shows on the view comments webpage.
 
 
 
