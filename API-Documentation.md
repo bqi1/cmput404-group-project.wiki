@@ -167,15 +167,25 @@ the latter endpoint is used to:
 
 View Comments:
 
-GET list of comments on a post with unique post_id from other authors with their user_id.
+Sending a GET request to the view comments of a post url allows users to view a list of comments on a post with unique post_id from other authors with their user_id.
 
-curl GET https://c404-project.herokuapp.com/author/3/posts/4375/viewComments/
+For example:
+use curl GET https://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/viewComments/
 
-should return:
+returns the following:
 
-{"type":"comment","author":{"type":"author","id":"http://c404-project.herokuapp.com/author/3","url":"http://c404-project.herokuapp.com/author/3","host":"http://c404-project.herokuapp.com/","displayName":"hf","github":""},"comment":"a bunch of string","contentType":"text","published":"2021-03-28T17:53+00:00","id":"http://c404-project.herokuapp.com/author/3/posts/4735/commentpost/2190234"}
+{"type":"comment","author":{"type":"author","id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a","url":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a","host":"http://c404posties.herokuapp.com/","displayName":"gg1","github":""},"comment":"how are you today","contentType":"text/markdown","published":"2021-03-28T17:53+00:00","id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/1296491645"}
 
-However, it is not returning the expected format currently.
+Create Comments:
+
+Creating a comment can be done using curl --data with new comment content and send the request to post comment url, and there is no restriction on creating a comment only once on a post with unique post_id from an author with unique user_id. 
+
+For example:
+
+use curl --data "comment=see you" http://c404-project.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/
+
+adds a new comment to the database table of firstapp_comment and shows on the view comments webpage.
+
 
 
 
