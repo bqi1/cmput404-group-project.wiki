@@ -165,7 +165,7 @@ the latter endpoint is used to:
 
 -view comments created for the post with unique post id create by the user with unique user id. It can be mainly performed using GET method to retrieve the comment data in the server.
 
-View Comments:
+## **View Comments**:
 
 Sending a GET request to the view comments of a post url allows users to view a list of comments on a post with unique post_id from other authors with their user_id.
 
@@ -176,7 +176,7 @@ returns the following:
 
 {"type":"comment","author":{"type":"author","id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a","url":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a","host":"http://c404posties.herokuapp.com/","displayName":"gg1","github":""},"comment":"how are you today","contentType":"text/markdown","published":"2021-03-28T17:53+00:00","id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/1296491645"}
 
-Create Comments:
+## **Create Comments**:
 
 Creating a comment can be done using curl --data with new comment content and send the request to post comment url, and there is no restriction on creating a comment only once on a post with unique post_id from an author with unique user_id. 
 
