@@ -183,7 +183,10 @@ returns:
 
 "http://c404posties.herokuapp.com/firstapp/28", "github": ""}
 
-POST the Author with http://c404posties.herokuapp.com/author/{UUID}, can only update Github and DisplayName. Must include both parameters.
+POST the Author with http://c404posties.herokuapp.com/author/{UUID}, can only update Github and DisplayName. Must include both parameters. Must be authenticated or is a super user.
+
+For example:
+curl --data "github=na&displayName=Banana" -u pickle:cheese https://c404posties.herokuapp.com/author/9f92c599f2c0423f80ef5d45300149c9
 
 # **Comment:**
 
