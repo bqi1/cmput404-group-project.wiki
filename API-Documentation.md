@@ -115,7 +115,7 @@ You can do https://c404posties.herokuapp.com/posts to retrieve all public posts 
 View post with *<unique_post_id>* by author with *<unique_user_id>*
 
 - curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>*
-- curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<Username>*:*<Password>*
+- curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password
 
 
 ### **Creating posts:**
@@ -123,13 +123,13 @@ Creating a post can be done in one of two ways: envoking a POST request to the f
 
 Create a post with randomly assigned unique id
 
-- curl --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -H -u *<Username>*:*<Password>*
-- curl --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u *<Username>*:*<Password>*' -H 'Content-Type: application/json'
+- curl --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -H -u Username:Password
+- curl --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u Username:Password' -H 'Content-Type: application/json'
 
 Create a post with *<unique_post_id>*
 
-- curl -X PUT --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<Username>*:*<Password>*
-- curl -X PUT --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<Username>*:*<Password>* -H 'Content-Type: application/json'
+- curl -X PUT --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password
+- curl -X PUT --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password -H 'Content-Type: application/json'
 
 
 ### **Modifying posts:**
@@ -137,15 +137,15 @@ To modify a post, send a POST request to the second endpoint, and the post with 
 
 Modify a post with *<unique_post_id>*
 
-- curl --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<Username>*:*<Password>*
-- curl --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<Username>*:*<Password>* -H 'Content-Type: application/json'
+- curl --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password
+- curl --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password -H 'Content-Type: application/json'
 
 ### **Deleting posts:**
 To delete apost, send a DELETE request to the second endpoint, and the post with *<unique_post_id>*, belonging to the author with *<unique_user_id>* will be deleted. Please note that if the post with *<unique_post_id>*,  a 404 response will be returned, as this method is for deleting existing posts. Authentication MUST be passed in order to successfully delete a post. Here is an example on how to delete posts with this endpoint:
 
 Delete a post with *<unique_post_id>*
 
-- curl -X DELETE https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -H -u *<Username>*:*<Password>*
+- curl -X DELETE https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -H -u Username:Password
 
 
 
