@@ -1,6 +1,6 @@
 The Webserver is https://c404posties.herokuapp.com/
 
-We use Basic Authentication. An example admin authentication (Username:Password) is AdminB:AdminB and an example normal user authentication is NormalUser:Pass
+We use Basic Authentication. An example admin authentication (*<username>*:*<password>*) is AdminB:AdminB and an example normal user authentication is NormalUser:Pass
 
 
 # **POSTING:**
@@ -29,6 +29,12 @@ These four functions are perforemd via GET, POST, PUT and DELETE requests respec
 
 ## **(PLEASE NOTE: All examples user cURL)**
 
+
+### **Authenticating posts**
+For all actions that require authentication, there are 2 ways to do it:
+- Through basicauth: in cURL, pass -u *<username>*:*<password>*
+- Through tokenauth: in cURL, pass -H "Authorization: Token: *<author_api_token>*"
+
 ### **Viewing posts:**
 To view all posts by an author, make a GET request to the first endpoint, and to see a specific post, make a GET request to the second endpoint.
 All posts that are not private are returned regardless of authentication passed. If a user is not allowed to see a post (the post's author has made it private), authentication must be passed to see this post. Here are some examples on how to view posts with these endpoints:
@@ -36,7 +42,7 @@ All posts that are not private are returned regardless of authentication passed.
 View all posts by author with *<unique_user_id>*
 
 - curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/
-- curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u Username:Password
+- curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u *<username>*:*<password>*
 
 Example response:
 
@@ -46,41 +52,21 @@ Example response:
 
         "type": "post",
 
-        "title": "MyTitle",
+        "title": "A title",
 
-        "id": "http://c404posties.herokuapp.com/author/9f92c599f2c0423f80ef5d45300149c9/posts/151744354",
+        "id": "http://localhost:8000/author/30dafcfa0c1647ca933f37f354e39a13/posts/99969743",
 
         "source": "http://lastplaceigotthisfrom.com/posts/yyyyy",
 
-        "origin": "http://c404posties.herokuapp.com/posts",
+        "origin": "http://localhost:8000/posts",
 
-        "description": "MyDescription",
+        "description": "A post",
 
         "contentType": "text/plain",
 
-        "content": "MyContent",
+        "content": "Some content",
 
-        "author": {
-
-            "id": "http://http://c404posties.herokuapp.com/author/9f92c599f2c0423f80ef5d45300149c9",
-
-            "host": "http://c404posties.herokuapp.com/",
-
-            "displayName": "Banana",
-
-            "url": "http://c404posties.herokuapp.com/firstapp/31",
-
-            "github": "na"
-
-        },
-
-        "categories": [
-
-            "web",
-
-            "tutorial"
-
-        ],
+        "categories": [],
 
         "count": 0,
 
@@ -88,15 +74,15 @@ Example response:
 
         "comments": [],
 
-        "published": "2021-04-01 08:22:53.223502",
-
-        "visibility": "PUBLIC",
+        "visibility": [
+            "PUBLIC"
+        ],
 
         "unlisted": false,
 
-        "post_id": 151744354,
+        "post_id": 99969743,
 
-        "user_id": "9f92c599f2c0423f80ef5d45300149c9",
+        "user_id": "30dafcfa0c1647ca933f37f354e39a13",
 
         "image": "0",
 
@@ -104,7 +90,21 @@ Example response:
 
         "privfriends": false,
 
-        "timestamp": "2021-04-01 08:22:53.223502"
+        "published": "2021-04-01 18:41:12.209071",
+
+        "author": {
+
+            "id": "http://http://localhost:8000/author/30dafcfa0c1647ca933f37f354e39a13",
+
+            "host": "http://localhost:8000/",
+
+            "displayName": "kandrosc",
+
+            "url": "http://localhost:8000/firstapp/13",
+
+            "github": ""
+
+        }
 
     }
 
@@ -115,7 +115,7 @@ You can do https://c404posties.herokuapp.com/posts to retrieve all public posts 
 View post with *<unique_post_id>* by author with *<unique_user_id>*
 
 - curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>*
-- curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password
+- curl https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<username>*:*<password>*
 
 
 ### **Creating posts:**
@@ -123,13 +123,13 @@ Creating a post can be done in one of two ways: envoking a POST request to the f
 
 Create a post with randomly assigned unique id
 
-- curl --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -H -u Username:Password
-- curl --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u Username:Password' -H 'Content-Type: application/json'
+- curl --data "title=start&description=desc&markdown=0&content=hello&privfriends=0&unlisted=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u *<username>*:*<password>*
+- curl --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0,"unlisted":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/ -u *<username>*:*<password>*' -H 'Content-Type: application/json'
 
 Create a post with *<unique_post_id>*
 
-- curl -X PUT --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password
-- curl -X PUT --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password -H 'Content-Type: application/json'
+- curl -X PUT --data "title=start&description=desc&markdown=0&content=hello&privfriends=0&unlisted=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<username>*:*<password>*
+- curl -X PUT --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0,"unlisted":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<username>*:*<password>* -H 'Content-Type: application/json'
 
 
 ### **Modifying posts:**
@@ -137,15 +137,15 @@ To modify a post, send a POST request to the second endpoint, and the post with 
 
 Modify a post with *<unique_post_id>*
 
-- curl --data "title=start&description=desc&markdown=0&content=hello&privfriends=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password
-- curl --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u Username:Password -H 'Content-Type: application/json'
+- curl --data "title=start&description=desc&markdown=0&content=hello&privfriends=0&unlisted=0" https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<username>*:*<password>*
+- curl --data '{"title":"start","description":"desc","markdown":0,"content":"hello","privfriends":0,"unlisted":0}' https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<username>*:*<password>* -H 'Content-Type: application/json'
 
 ### **Deleting posts:**
 To delete apost, send a DELETE request to the second endpoint, and the post with *<unique_post_id>*, belonging to the author with *<unique_user_id>* will be deleted. Please note that if the post with *<unique_post_id>*,  a 404 response will be returned, as this method is for deleting existing posts. Authentication MUST be passed in order to successfully delete a post. Here is an example on how to delete posts with this endpoint:
 
 Delete a post with *<unique_post_id>*
 
-- curl -X DELETE https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -H -u Username:Password
+- curl -X DELETE https://c404posties.herokuapp.com/author/*<unique_user_id>*/posts/*<unique_post_id>* -u *<username>*:*<password>*
 
 
 
