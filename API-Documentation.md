@@ -257,6 +257,7 @@ POST https://c404posties.herokuapp.com/author/ae80bc0981814bad8a9a9a53a65bc041/i
 like/post/follow objects should match the project description exactly
 
 [
+
 {
     "type": "Follow",      
     "summary":"Greg wants to follow Lara",
