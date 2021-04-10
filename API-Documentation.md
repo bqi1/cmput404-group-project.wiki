@@ -248,6 +248,8 @@ GET https://c404posties.herokuapp.com/author/ae80bc0981814bad8a9a9a53a65bc041/in
 
 returns the posts sent to inbox of author ae80bc0981814bad8a9a9a53a65bc041
 
-example object : 
+example object : {"type": "inbox", "author": "https://c404posties.herokuapp.com/author/ae80bc0981814bad8a9a9a53a65bc041", "items": []}
 
+POST https://c404posties.herokuapp.com/author/ae80bc0981814bad8a9a9a53a65bc041/inbox
+-send a like/post/follow object to ae80bc0981814bad8a9a9a53a65bc041's inbox
 
