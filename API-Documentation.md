@@ -254,6 +254,6 @@ POST https://c404posties.herokuapp.com/author/ae80bc0981814bad8a9a9a53a65bc041/i
 
 -send a like/post/follow object to ae80bc0981814bad8a9a9a53a65bc041's inbox
 
-example like object
+all three objects should match the project description exactly
 
 
