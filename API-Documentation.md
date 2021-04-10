@@ -242,6 +242,12 @@ use curl --data "comment=see you" http://c404-project.herokuapp.com/author/cb7bb
 
 We now can searching for remote user and go into their profile page to send a friend request.
 
+# **Inbox**
 
+GET https://c404posties.herokuapp.com/author/ae80bc0981814bad8a9a9a53a65bc041/inbox
+
+returns the posts sent to inbox of author ae80bc0981814bad8a9a9a53a65bc041
+
+example object : 
 
 
