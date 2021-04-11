@@ -196,7 +196,7 @@ The endpoints for interacting with user comments are the following:
 
 /author/<user_id>/posts/<post_id>/comment/ and 
 
-/author/<user_id>/posts/<post_id>/viewComments/ and
+/author/<user_id>/posts/<post_id>/comments/ and
 
 where the former endpoint is used to:
 
