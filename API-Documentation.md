@@ -210,15 +210,20 @@ the latter endpoint is used to:
 
 Requires Basic Authentication
 
-Data required is an "author" dictionary. For example:
+Data required is "author" and "comment".
 
-{"id": "http://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716", 
+"author" is a dictionary with information about the author that sent the comment. For example:
 
-"host": "http://c404posties.herokuapp.com/", "displayName": "qweqweqwe", "url": 
+{"id": "http://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716",
+ 
 
-"http://c404posties.herokuapp.com/firstapp/28", "github": ""}. "id" must be the id of the author that sent the comment.
+"host": "http://c404posties.herokuapp.com/", "displayName": "qweqweqwe", "url":
+ 
 
-"comment" also is a plaintext representation of the comment to be added.
+"http://c404posties.herokuapp.com/firstapp/28", "github": ""}
+
+
+"comment" is a plaintext representation of the comment to be added.
 
 
 ## **View Comments**:
