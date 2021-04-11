@@ -231,7 +231,7 @@ Data required is "author" and "comment".
 Sending a GET request to the view comments of a post url allows users to view a list of comments on a post with unique post_id from other authors with their user_id.
 
 For example:
-use curl GET https://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/viewComments/
+use curl GET https://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/comments/
 
 returns the following:
 
@@ -247,7 +247,7 @@ returns the following:
 "comment":"how are you today",
 "contentType":"text/markdown",
 "published":"2021-03-28T17:53+00:00",
-"id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/viewComments/1296491645"
+"id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/comments/1296491645"
 }
 
 
