@@ -179,7 +179,7 @@ curl https://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716
 
 returns:
 
-{"id": "http://http://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716", 
+{"id": "http://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716", 
 
 "host": "http://c404posties.herokuapp.com/", "displayName": "qweqweqwe", "url": 
 
@@ -194,17 +194,32 @@ curl --data "github=na&displayName=Banana" -u pickle:cheese https://c404posties.
 
 The endpoints for interacting with user comments are the following:
 
-/author/<user_id>/posts/<post_id>/commentpost/ and 
+/author/<user_id>/posts/<post_id>/comment/ and 
 
-/author/<user_id>/posts/<post_id>/viewComments/
+/author/<user_id>/posts/<post_id>/viewComments/ and
 
 where the former endpoint is used to:
 
--create comment for a post with unique post id created by a user with unique user id. It can be mainly performed using POST method to update the comment data in the server.
+-create comment for a public post with unique post id created by a user with unique user id. It can be mainly performed using POST method to update the comment data in the server.
 
 the latter endpoint is used to:
 
 -view comments created for the post with unique post id create by the user with unique user id. It can be mainly performed using GET method to retrieve the comment data in the server.
+
+## **Posting Comments on Public Posts**:
+
+Requires Basic Authentication
+
+Data required is an "author" dictionary. For example:
+
+{"id": "http://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716", 
+
+"host": "http://c404posties.herokuapp.com/", "displayName": "qweqweqwe", "url": 
+
+"http://c404posties.herokuapp.com/firstapp/28", "github": ""}. "id" must be the id of the author that sent the comment.
+
+"comment" also is a plaintext representation of the comment to be added.
+
 
 ## **View Comments**:
 
@@ -230,13 +245,6 @@ returns the following:
 "id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/viewComments/1296491645"
 }
 
-## **Create Comments**:
-
-Creating a comment can be done using curl --data with new comment content and send the request to post comment url, and there is no restriction on creating a comment only once on a post with unique post_id from an author with unique user_id. 
-
-For example:
-
-use curl --data "comment=see you" http://c404-project.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/commentpost/ adds a new comment to the database table of firstapp_comment and shows on the view comments webpage.
 
 ## **Friends**
 
