@@ -250,6 +250,12 @@ returns the following:
 "id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/posts/91177675/comments/1296491645"
 }
 
+## **Comment Pagination**
+Comments for our posts are paginated. For example, you can go to https://c404posties.herokuapp.com/author/18b3aaea69db4d2aa373d3ae01fbabaf/posts/185469979/comments?page=3&size=2
+
+If page is invalid, an empty list is returned. If size is not specified, default is all comments. If page is not specified, default is all comments.
+
+
 
 ## **Friends**
 
