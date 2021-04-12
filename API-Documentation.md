@@ -259,7 +259,35 @@ If page is invalid, an empty list is returned. If size is not specified, default
 
 ## **Friends**
 
-We now can searching for remote user and go into their profile page to send a friend request.
+We now can search for remote users and go into their profile page to send a friend request.
+the URL would looks like http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/follow
+with the data below 
+here is an example of the JSON format:
+{
+          "type": "Follow",      
+          "summary":"user1 wants to follow user2",
+          "actor":{
+              "type":"author",
+              "id":"https://socialdistributionproject.herokuapp.com/author/f20d3g13-58b4-4fad-8f58-892be8d4b438/",
+              "url":"https://socialdistributionproject.herokuapp.com/author/f20d3g13-58b4-4fad-8f58-892be8d4b438/",
+              "host":"socialdistributionproject.herokuapp.com",
+              "displayName":"Name1",
+              "github": "http://github.com/gjohnson"
+          },
+          "object":{
+              "type":"author",
+              # ID of the Author
+              "id":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a",
+              # the home host of the author
+              "host":"socialdistributionproject.herokuapp.com",
+              # the display name of the author
+              "displayName":"Name2",
+              # url to the authors profile
+              "url":"http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a",
+              # HATEOS url for Github API
+              "github": "http://github.com/laracroft"
+          }
+      }
 
 # **Inbox**
 
