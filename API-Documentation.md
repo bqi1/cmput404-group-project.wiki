@@ -181,9 +181,16 @@ returns:
 
 {"id": "http://c404posties.herokuapp.com/author/d1443a791a2e4f3fb889a828cce0a716", 
 
-"host": "http://c404posties.herokuapp.com/", "displayName": "qweqweqwe", "url": 
 
-"http://c404posties.herokuapp.com/firstapp/28", "github": ""}
+"host": "http://c404posties.herokuapp.com/",
+
+ "displayName": "qweqweqwe", 
+
+"url":  "http://c404posties.herokuapp.com/firstapp/28", 
+
+"github": "",
+
+"type": "author"}
 
 POST the Author with http://c404posties.herokuapp.com/author/{UUID}, can only update Github and displayName. Must include both parameters. Must be authenticated or is a super user.
 
