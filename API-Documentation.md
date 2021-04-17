@@ -293,7 +293,7 @@ We now can search for remote users and go into their profile page to send a frie
 the URL would looks like http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/follow
 with the data below 
 here is an example of the JSON format:
-`{
+{
           "type": "Follow",      
           "summary":"user1 wants to follow user2",
           "actor":{
@@ -317,7 +317,23 @@ here is an example of the JSON format:
               # HATEOS url for Github API
               "github": "http://github.com/laracroft"
           }
-      }`
+      }
+}
+
+**How to do follow and friend request:**
+**follow**
+1.in the search bar on the top of the screen, search for a user.
+2.Click the user you are looking for and go into their profile.
+3.At the bottom of their profile, you can find a button named follow.
+4.Click the follow button and you two will be in the following relationship
+5.You can find out follow list and following in your profile, all people follow you can be seen in follow list, and all people you are following can be seen in the following list.
+
+**friend**
+1.in the search bar on the top of the screen, search for a user.
+2.Click the user you are looking for and go into their profile.
+3.At the bottom of their profile, you can find a button named follow.
+4.Click the follow button and you two will be in the following relationship
+5.You can find out the friend list in your profile, all people be friend with you can be seen in the list
 
 # **Inbox**
 
