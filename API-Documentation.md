@@ -293,7 +293,7 @@ We now can search for remote users and go into their profile page to send a frie
 the URL would looks like http://c404posties.herokuapp.com/author/cb7bbe0833ec4c6da222e4954b57a55a/follow
 with the data below 
 here is an example of the JSON format:
-{
+`{
           "type": "Follow",      
           "summary":"user1 wants to follow user2",
           "actor":{
@@ -317,7 +317,7 @@ here is an example of the JSON format:
               # HATEOS url for Github API
               "github": "http://github.com/laracroft"
           }
-      }
+      }`
 
 # **Inbox**
 
