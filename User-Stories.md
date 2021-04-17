@@ -1,4 +1,4 @@
-- As an author I want to make public posts.
+   - As an author I want to make public posts.
    - As an author I want to edit public posts.
    - As an author, posts I create can link to images.
    - As an author, posts I create can be images.
@@ -31,9 +31,9 @@
    - As a server admin, I want to be able add, modify, and remove
      authors.
    - As a server admin, I want to OPTIONALLY be able allow users to sign up but
-     require my OK to finally be on my server
+     require my OK to finally be on my server. This is done by having a Settings model in the admin panel. Toggling users need authentication determines if a user should wait to be authenticated.
    - As a server admin, I don't want to do heavy setup to get the
-     posts of my author's friends.
+     posts of my author's friends. Done with a search bar for posts in the admin page, you can search for posts by username. The idea is that by looking up the username of author's friends in the "friend list" page, you can type those usernames into the search bar under posts and get those posts.
    - As a server admin, I want a restful interface for most operations
    - As an author, other authors cannot modify my public post
    - As an author, other authors cannot modify my shared to friends post.
@@ -48,7 +48,7 @@
    - As a server admin, I want to be able to remove nodes and stop
      sharing with them.
    - As a server admin, I can limit nodes connecting to me via
-     authentication.
+     authentication. This is done by creating a Node object in the admin panel with credentials and no trailing slash
    - As a server admin, node to node connections can be authenticated
      with HTTP Basic Auth
    - As a server admin, I can disable the node to node interfaces for
